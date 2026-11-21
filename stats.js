@@ -160,21 +160,24 @@ async function visits() {
   if (!rows.length) return console.log('  (없음)');
   // Nothing identifies a person, so visitors are estimated: pages from the same country less than
   // 30 minutes apart are one visit. Two strangers in the same half hour would merge; rare at this volume.
-  let people = 0, prev = null;
-  const perDay = {};
+  let prev = null;
+  const visitors = [];
   for (const r of rows) {
     const t = new Date(String(r.timestamp).replace(' ', 'T') + 'Z').getTime();
     if (!prev || r.country !== prev.country || t - prev.t > 30 * 60e3) {
       if (prev) console.log('');
-      people++;
-      const day = kst(r.timestamp).slice(0, 5);
-      perDay[day] = (perDay[day] || 0) + 1;
+      visitors.push({ day: kst(r.timestamp).slice(0, 5), back: 0 });
     }
     prev = { t, country: r.country };
+    if (Number(r.visit) === 2) visitors.at(-1).back = 1;
     const back = Number(r.visit) === 2 ? ' 재방문' : '';
     console.log(`  ${kst(r.timestamp)}  ${(r.country + '/' + r.colo).padEnd(7)} ${String(Math.round(r.secs) + '초').padStart(6)}  편집${String(Math.round(r.edits)).padEnd(3)} 스크롤${String(Math.round(r.depth)).padStart(3)}%${back}  ${r.path}${r.fields ? '  [' + r.fields + ']' : ''}`);
   }
-  console.log(`\n추정 방문자 ${people}명 · 본 페이지 ${rows.length}개 · 일별(한국시간) ${Object.entries(perDay).map(([d, n]) => d + ' ' + n + '명').join(', ')}`);
+  const perDay = {};
+  for (const v of visitors) { const d = perDay[v.day] ??= { n: 0, back: 0 }; d.n++; d.back += v.back; }
+  console.log(`\n추정 방문자 ${visitors.length}명 · 본 페이지 ${rows.length}개`);
+  console.log('일별(한국시간, 재방문 = 다른 날 왔던 사람)');
+  for (const [d, x] of Object.entries(perDay)) console.log(`  ${d}  ${String(x.n).padStart(3)}명  재방문 ${x.back} (${pct(x.back, x.n)})`);
 }
 
 /* Cloudflare Web Analytics has been recording since launch, unlike the beacon above.
