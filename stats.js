@@ -164,11 +164,12 @@ async function visits() {
   const visitors = [];
   for (const r of rows) {
     const t = new Date(String(r.timestamp).replace(' ', 'T') + 'Z').getTime();
-    if (!prev || r.country !== prev.country || t - prev.t > 30 * 60e3) {
+    // A browser reports the same new/returning flag on every page of a day, so a change means another person.
+    if (!prev || r.country !== prev.country || t - prev.t > 30 * 60e3 || Number(r.visit) !== prev.visit) {
       if (prev) console.log('');
       visitors.push({ day: kst(r.timestamp).slice(0, 5), back: 0 });
     }
-    prev = { t, country: r.country };
+    prev = { t, country: r.country, visit: Number(r.visit) };
     if (Number(r.visit) === 2) visitors.at(-1).back = 1;
     const back = Number(r.visit) === 2 ? ' 재방문' : '';
     console.log(`  ${kst(r.timestamp)}  ${(r.country + '/' + r.colo).padEnd(7)} ${String(Math.round(r.secs) + '초').padStart(6)}  편집${String(Math.round(r.edits)).padEnd(3)} 스크롤${String(Math.round(r.depth)).padStart(3)}%${back}  ${r.path}${r.fields ? '  [' + r.fields + ']' : ''}`);
