@@ -11,6 +11,9 @@ const SF = global.SF;
 
 const OG_IMAGE = '/og.png';  // 1200x630, drawn by og-image.py
 const SITE = { name: 'MarketFee', url: 'https://marketfee.org', adsensePub: 'ca-pub-5695549885895685', email: 'hana108789@gmail.com' };
+// Kakao AdFit unit (DAN-…, 320x100) from adfit.kakao.com. Korean pages only: its advertisers are Korean.
+// Empty = no ad. Sits below <main>, away from the calculator inputs, so it is never clicked by accident.
+const ADFIT = '';
 const ADSENSE = `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${SITE.adsensePub}" crossorigin="anonymous"></script>`;
 const LOGO = `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect width="24" height="24" rx="6" fill="#2f5bd0"/><path d="M7 15.5 10.2 11l2.6 2.6L17 8" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="17" cy="8" r="1.6" fill="#fff"/></svg>`;
 const FAVICON = `<link rel="icon" href="data:image/svg+xml,${encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><rect width="24" height="24" rx="6" fill="#2f5bd0"/><path d="M7 15.5 10.2 11l2.6 2.6L17 8" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="17" cy="8" r="1.6" fill="#fff"/></svg>')}">`;
@@ -110,7 +113,8 @@ ${head}
 <header><div class="bar"><a href="${hubOf(lang)}" class="brand">${LOGO}${SITE.name}</a>${switcher}</div></header>
 <main>
 ${body}
-</main>
+</main>${lang === 'ko' && ADFIT ? `
+<div style="text-align:center;margin:24px 0"><ins class="kakao_ad_area" style="display:none" data-ad-unit="${ADFIT}" data-ad-width="320" data-ad-height="100"></ins><script async src="https://t1.daumcdn.net/kas/static/ba.min.js"></script></div>` : ''}
 <footer><p><a href="${hubOf(lang)}">${esc(t.home)}</a> · ${foot.join(' · ')}</p>
 <p class="site">${sitePages.join(' · ')} · <span>© ${new Date().getFullYear()} ${SITE.name}</span></p></footer>
 <script>document.addEventListener('click',function(e){var d=document.querySelector('.langs[open]');if(d&&!d.contains(e.target))d.removeAttribute('open')});</script>
