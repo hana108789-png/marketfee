@@ -214,6 +214,10 @@ const crumbLd = (lang, name) => ld({
 const faqLd = faq => `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) })}</script>`;
 // m.updated: the date this marketplace's rates were last checked against its official pages
 const sourcesLine = (m, lang) => `<p class="meta">${esc(SF.I18N[lang].updated)}: ${m.updated || SF.UPDATED} · ${esc(SF.I18N[lang].sources)}: ${m.sources.map(x => `<a href="${x.u}" rel="nofollow noopener" target="_blank">${esc(x.n)}</a>`).join(', ')}</p>`;
+// m.news: [{ d: 'YYYY-MM-DD', ko: '…', ja: '…' }] — fee changes a returning seller should see first, newest first.
+const newsOf = (m, lang) => (m.news || []).filter(x => x[lang]).sort((a, b) => b.d.localeCompare(a.d));
+const newsList = (h, items) => items.length ? `<div class="news"><b>🔔 ${esc(h)}</b><ul>${items.join('')}</ul></div>` : '';
+const newsBox = (m, lang) => newsList(SF.I18N[lang].newsH, newsOf(m, lang).map(x => `<li><time>${x.d}</time>${esc(x[lang])}</li>`));
 
 // Commission range straight from the category options — language-neutral, no translation needed.
 const rateRange = (m, lang) => {
@@ -248,6 +252,7 @@ for (const m of SF.MARKETS) {
     const myGroups = groupsIn(lang).filter(g => g.markets.includes(m.id));
     const body = `<article>
 <h1>${esc(s.h1)}</h1>
+${newsBox(m, lang)}
 <p class="intro">${esc(s.intro)}</p>
 <div class="ad" data-slot="top"></div>
 <section class="calc"><form id="f" autocomplete="off">${SF.formHtml(m, lang, SF.defaults(m))}</form><div id="out" class="out">${SF.outHtml(m, lang, SF.defaults(m))}</div>${peersBlock(m, lang)}<div id="saved" class="saved"><ul data-h="${esc(t.savedH)}"></ul><div class="save-row"><input id="sname" maxlength="40" autocomplete="off" placeholder="${esc(t.saveName)}" aria-label="${esc(t.saveName)}"><button type="button" id="save" class="btn">${esc(t.saveBtn)}</button></div><p>${esc(t.savedNote)}</p></div></section>
@@ -312,9 +317,13 @@ for (const lang of SF.LANGS) {
   const size = code => SF.MARKETS.filter(m => (m.countries.length > 1 ? 'EU' : m.countries[0]) === code).length;
   const order = Object.keys(byCountry).sort((a, b) =>
     (b === home) - (a === home) || size(b) - size(a) || a.localeCompare(b));
+  const hubNews = marketsIn(lang).flatMap(m => newsOf(m, lang).map(x => ({ m, x })))
+    .sort((a, b) => b.x.d.localeCompare(a.x.d)).slice(0, 8)
+    .map(({ m, x }) => `<li><time>${x.d}</time><a href="${pathOf(m, lang)}">${esc(pname(m, lang))}</a> – ${esc(x[lang])}</li>`);
   const hubBody = `<article>
 <h1>${esc(t.hubH1)}</h1>
 <p class="intro">${esc(t.hubIntro)}</p>
+${newsList(t.newsListH, hubNews)}
 <div class="ad" data-slot="top"></div>
 ${tools.length ? `<ul class="list cards">${tools.map(m => card(m, lang)).join('')}</ul>` : ''}
 ${/* one group would just repeat the link in its country heading below */ gs.length > 1 ? `<h2>${esc(t.compareH)}</h2><ul class="list cards cmps">${gs.map(g => cmpCard(g, lang)).join('')}</ul>` : ''}
@@ -391,6 +400,7 @@ for (const id of Object.keys(SF.GUIDES)) {
     const calcLink = `<a class="btn" href="${pathOf(m, lang)}">${esc(t.guideCta)} →</a>`;
     const body = `<article class="page guide">
 <h1>${esc(g.h1)}</h1>
+${newsBox(m, lang)}
 <p class="intro">${esc(g.lead)}</p>
 <p class="cta big">${calcLink}</p>
 ${g.body.map(([h, ...ps]) => `<section class="wrap"><h2>${esc(h)}</h2>${ps.map(block).join('')}</section>`).join('\n')}
@@ -452,7 +462,8 @@ fs.writeFileSync(dist('sitemap.xml'),
   // Google is asked not to index the pages in google-noindex.txt, so the sitemap does not offer them to it either.
   // Bing and Naver still get every page through IndexNow (notify.js reads lastmod.json).
   + urls.filter(u => !GOOGLE_NOINDEX.has(u.url)).map(sitemapUrl).join('\n') + '\n</urlset>\n');
-fs.writeFileSync(dist('robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${SITE.url}/sitemap.xml\n`);
+// The last line is Daum Webmaster Tools' site ownership proof (a hash, not the PIN itself).
+fs.writeFileSync(dist('robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${SITE.url}/sitemap.xml\n#DaumWebMasterTool:469075aa2aab4d1be948c7015fd4600cc9eb91ab50db6f3cdc418d27f63de529:1WWNhsBpIA71pYGMpHliMw==\n`);
 
 // Naver's crawler discovers pages through RSS far more readily than through a sitemap; two
 // weeks of sitemap alone got one page indexed. Korean pages only: Naver ranks Korean content.

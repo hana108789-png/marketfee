@@ -5,7 +5,7 @@
   // One entry per page; `body` is an array of [heading, ...paragraphs] blocks.
   SF.PAGES = {
     about: {
-      updated: '2026-11-03',
+      updated: '2026-12-15',
       slug: { en: 'about', de: 'ueber-uns', fr: 'a-propos', it: 'chi-siamo', es: 'acerca-de', nl: 'over-ons', ja: 'about', ko: 'about' },
       s: {
         en: {
@@ -17,7 +17,7 @@
               'Almost every marketplace fee calculator on the web covers the same three marketplaces: Amazon, eBay and Etsy. If you sell on Coupang, Naver SmartStore, Rakuten Ichiba, Yahoo! Shopping, Kaufland, OTTO, Cdiscount, Fnac or bol, you are left reading a PDF of commission rates and doing the arithmetic yourself — usually in the wrong language.',
               'MarketFee exists to close that gap. Every marketplace here is one the mainstream tools skip, and every calculator is written in the language its sellers actually use.'],
             ['How the numbers are produced',
-              'Each marketplace has its own fee model, and the differences matter more than the headline percentage. Coupang separates its payment fee from the sales commission and adds VAT to both. Naver charges a low sales commission but layers an order management fee on top, tiered by your reported annual revenue. Rakuten combines a monthly plan fee with a system usage fee that falls as your sales grow. OTTO charges an extra 16 % on the shipping your customer pays.',
+              'Each marketplace has its own fee model, and the differences matter more than the headline percentage. Coupang’s category commission already includes payment processing, but buyer-paid shipping carries its own 3 %, and VAT is added to both. Naver charges a low sales commission but layers an order management fee on top, tiered by your reported annual revenue. Rakuten combines a monthly plan fee with a system usage fee that falls as your sales grow. OTTO charges an extra 16 % on the shipping your customer pays.',
               'Every calculator models these rules individually rather than applying one generic formula. Rates are taken from official fee schedules and established seller guides, and every page lists its sources so you can check them.'],
             ['What we do not do',
               'We do not sell software, take affiliate commissions from the marketplaces, or rank them by who pays us. Where a comparison shows one marketplace paying out more than another, that is the arithmetic, not an endorsement.',
@@ -26,6 +26,8 @@
               'Marketplaces change their fees often, sometimes with little notice. The rates here are a starting point, not gospel, and every one of them is editable so you can put in the figure your own seller account shows.',
               'If you find a rate that is wrong or out of date, tell us and include where you saw the correct figure. Corrections are the most useful message we get.'],
             ['Recent checks and corrections',
+              '15 Dec 2026 — Corrections: Coupang does not charge a separate payment fee; it is part of the category commission, and buyer-paid shipping carries 3 % plus VAT. Naver SmartStore’s order management fee tiers now reflect the 1 October 2025 cut (1.947–3.63 %).',
+              '15 Dec 2026 — Rechecked the fees of all 18 marketplaces. Added Rakuten’s plan fees from 1 February 2027, the end of Toss Shopping’s 6 % incentive, Ably’s 20 % kids category, eBay’s 3.25 % currency conversion charge, Gmarket’s 2 % fee on price-comparison/CPS orders, bol’s new fixed fees, OTTO’s 10 % for shelf-stable and pet food, and TikTok Shop in NL, BE, AT and PL. Calculator pages now show a notice when a fee changes.',
               '7 Oct 2026 — Rakuten Ichiba: the official plan page lists R-Messe (¥3,000–5,000 a month) as free for now, so it was taken out of the fixed monthly cost.',
               '7 Oct 2026 — Amazon Japan calculator added with the rates revised on 1 April 2026 (+0.4 points on referral fees over ¥750, lower FBA fees for items of ¥1,000 or less), checked against four of Amazon’s own worked examples. eBay calculator added from eBay’s fee pages, including the international fee by seller country.',
               '7 Oct 2026 — Qoo10: confirmed on Qoo10 University that the 6–10 % sales commission already includes payment processing.',
@@ -43,7 +45,7 @@
               '웹에 있는 마켓플레이스 수수료 계산기는 거의 전부 아마존·이베이·엣시 세 곳만 다룹니다. 쿠팡, 네이버 스마트스토어, 라쿠텐, Yahoo!ショッピング, Kaufland, OTTO, Cdiscount, Fnac, bol에서 파는 셀러는 수수료율 PDF를 열어놓고 직접 계산해야 하고, 그마저 모르는 언어로 된 경우가 많습니다.',
               'MarketFee는 그 빈자리를 메우려고 만들었습니다. 여기 있는 마켓은 전부 주류 도구가 건너뛴 곳이고, 계산기는 그 마켓 셀러가 실제로 쓰는 언어로 쓰여 있습니다.'],
             ['숫자를 어떻게 만드나',
-              '마켓마다 수수료 구조가 다르고, 그 차이가 명목 요율보다 중요합니다. 쿠팡은 결제수수료를 판매수수료와 분리해 표기하고 둘 다에 부가세가 붙습니다. 네이버는 판매수수료가 낮은 대신 국세청 신고 매출에 따라 주문관리수수료가 얹힙니다. 라쿠텐은 월 출점료와, 매출이 늘수록 내려가는 시스템이용료가 겹칩니다. OTTO는 고객이 낸 배송비에 16%를 따로 물립니다.',
+              '마켓마다 수수료 구조가 다르고, 그 차이가 명목 요율보다 중요합니다. 쿠팡은 결제수수료가 판매수수료에 포함돼 있는 대신 유료 배송비에 3%가 따로 붙고, 둘 다에 부가세가 붙습니다. 네이버는 판매수수료가 낮은 대신 국세청 신고 매출에 따라 주문관리수수료가 얹힙니다. 라쿠텐은 월 출점료와, 매출이 늘수록 내려가는 시스템이용료가 겹칩니다. OTTO는 고객이 낸 배송비에 16%를 따로 물립니다.',
               '각 계산기는 이 규칙을 하나씩 따로 구현했습니다. 하나의 공식을 모든 마켓에 갖다 쓰지 않았습니다. 요율은 공식 수수료표와 신뢰할 만한 셀러 가이드에서 가져왔고, 모든 페이지 하단에 출처를 적어 두었습니다.'],
             ['하지 않는 것',
               '소프트웨어를 팔지 않고, 마켓에서 제휴 수수료를 받지 않으며, 돈을 낸 순서로 순위를 매기지 않습니다. 비교표에서 어떤 마켓이 더 많이 남는다고 나오면 그건 계산 결과일 뿐 추천이 아닙니다.',
@@ -52,6 +54,8 @@
               '마켓은 수수료를 자주 바꾸고, 예고가 짧을 때도 많습니다. 여기 요율은 출발점이지 정답이 아니며, 모두 직접 수정할 수 있게 해두었습니다. 본인 판매자 센터에 나오는 숫자를 넣어서 쓰시면 됩니다.',
               '틀렸거나 오래된 요율을 발견하시면 알려주세요. 맞는 숫자를 어디서 보셨는지 함께 적어주시면 가장 도움이 됩니다.'],
             ['최근 확인·수정 내역',
+              '2026년 12월 15일 — 정정: 쿠팡은 결제수수료를 따로 받지 않습니다. 결제수수료는 카테고리 판매수수료에 포함돼 있고, 유료 배송비에 3%(부가세 별도)가 붙습니다. 네이버 스마트스토어 주문관리수수료는 2025년 10월 1일 인하(1.947~3.63%)를 반영했습니다.',
+              '2026년 12월 15일 — 18개 마켓의 수수료를 다시 확인했습니다. 라쿠텐 2027년 2월 1일 월 출점료 인상, 토스쇼핑 배송 품질 우수 인센티브(6%) 종료, 에이블리 키즈 카테고리 20%, eBay 환전 수수료 3.25%, G마켓 가격비교·CPS 채널 경유 주문 2%, bol 건당 고정 수수료 인상, OTTO 상온 보관 식품·반려동물 사료 10%, TikTok Shop 네덜란드·벨기에·오스트리아·폴란드 오픈을 반영했습니다. 수수료가 바뀌면 계산기 페이지에 변경 소식을 띄웁니다.',
               '2026년 11월 3일 — 에이블리 계산기 추가. 에이블리 셀러스퀘어 공식 입점 안내 기준으로 셀러스 플랫폼 수수료 4% + 결제 수수료 3.96%, 라이프 16%, 뷰티 21%, 브랜드·4910 25%(모두 VAT 별도)를 반영했습니다. 셀러스 플랫폼 수수료를 3%로 적은 글이 많지만 공식 안내는 4%입니다. 원가·판매가로 마진율과 목표 마진율 판매가를 계산하는 마진율 계산기도 추가했습니다. 같은 날 토스쇼핑 계산기도 추가했습니다. 토스쇼핑 셀러 가이드 기준으로 상품 판매 수수료 8%(배송 품질 우수 6%, 광고 판매 0%)와 연매출 등급별 결제 수수료 1.60~3.00%(모두 VAT 별도)를 반영했습니다. 무신사 계산기도 추가했습니다. 무신사는 공개 수수료표 없이 브랜드별 계약 수수료를 쓰므로, 중소기업중앙회 2024년 실태조사의 무신사 평균 27.8%를 기본값으로 두고 계약 수수료를 직접 넣게 했습니다.',
               '2026년 10월 7일 — 라쿠텐: 공식 출점 플랜 페이지에 R-Messe 이용료(월 3,000~5,000엔)가 무료 기간으로 나와 있어 월 고정비에서 뺐습니다.',
               '2026년 10월 7일 — 아마존 재팬 계산기 추가. 2026년 4월 1일 개정(750엔 초과 판매수수료 +0.4%포인트, 1,000엔 이하 상품 FBA 수수료 인하)을 반영했고, 아마존 공식 계산 예시 4건과 일치하는지 확인했습니다. 이베이 계산기도 공식 수수료 페이지를 기준으로 추가했습니다(판매자 국가별 국제 수수료 포함).',
@@ -70,7 +74,7 @@
               'ウェブ上のモール手数料計算ツールは、そのほとんどがAmazon・eBay・Etsyの3つしか扱っていません。楽天市場、Yahoo!ショッピング、Qoo10、クーパン、Kaufland、OTTO、Cdiscount、Fnac、bolで販売する出店者は、料率表のPDFを開いて自分で計算するしかなく、しかも読めない言語であることも少なくありません。',
               'MarketFeeはその空白を埋めるために作りました。ここにあるモールはすべて主要ツールが飛ばしている先で、計算ツールはその出店者が実際に使う言語で書かれています。'],
             ['数字の作り方',
-              'モールごとに手数料の仕組みが違い、その違いは表向きの料率よりも効いてきます。楽天市場は月額出店料と、売上が伸びるほど下がるシステム利用料が重なります。Yahoo!ショッピングは2026年9月から月額システム利用料と売上ロイヤリティが新設されました。Qoo10は月額0円でカテゴリ別料率のみ。クーパンは決済手数料を販売手数料と分けて表示し、両方に付加価値税がかかります。',
+              'モールごとに手数料の仕組みが違い、その違いは表向きの料率よりも効いてきます。楽天市場は月額出店料と、売上が伸びるほど下がるシステム利用料が重なります。Yahoo!ショッピングは2026年9月から月額システム利用料と売上ロイヤリティが新設されました。Qoo10は月額0円でカテゴリ別料率のみ。クーパンは決済手数料が販売手数料に含まれる一方、購入者負担の送料に3%が別途かかり、両方に付加価値税がかかります。',
               '各計算ツールはこれらの規則を個別に実装しています。ひとつの式をすべてのモールに当てはめてはいません。料率は公式の手数料表と信頼できる出店ガイドから取り、各ページの下部に出典を明記しています。'],
             ['やらないこと',
               'ソフトウェアを販売せず、モールからアフィリエイト報酬を受け取らず、支払い順に並べることもしません。比較表であるモールの利益が多く出ても、それは計算結果であって推奨ではありません。',
@@ -79,6 +83,8 @@
               'モールは手数料を頻繁に変更し、予告が短いこともあります。ここの料率は出発点であって決定版ではありません。すべて編集できるようにしてあるので、ご自身の管理画面に出ている数字を入れてお使いください。',
               '誤りや古い料率を見つけたらお知らせください。正しい数字をどこで見たかを添えていただけると最も助かります。'],
             ['最近の確認と訂正',
+              '2026年12月15日 — 訂正：クーパンは決済手数料を別途取りません。決済手数料はカテゴリ別の販売手数料に含まれ、購入者負担の送料に3%（付加価値税別）がかかります。NAVERスマートストアの注文管理手数料は2025年10月1日の引き下げ（1.947〜3.63%）を反映しました。',
+              '2026年12月15日 — 18モールの手数料を再確認しました。楽天市場の2027年2月1日からの月額出店料、トスショッピングの配送品質インセンティブ（6%）終了、エイブリーのキッズカテゴリ20%、eBayの為替換算手数料3.25%、Gマーケットの価格比較・CPS経由注文2%、bolの1点ごとの固定額引き上げ、OTTOの常温食品・ペットフード10%、TikTok Shopのオランダ・ベルギー・オーストリア・ポーランド開始を反映しました。手数料が変わると計算ツールのページにお知らせを表示します。',
               '2026年10月7日 — 楽天市場：公式の出店プランページでR-Messe利用料（月3,000〜5,000円）が無料期間中とされているため、月額固定費から外しました。',
               '2026年10月7日 — Amazon手数料計算ツールを追加。2026年4月1日改定（750円超の販売手数料+0.4ポイント、1,000円以下の商品のFBA配送代行手数料引き下げ）を反映し、Amazon公式の計算例4件と一致することを確認しました。eBay手数料計算ツールも公式の手数料ページをもとに追加しました。',
               '2026年10月7日 — Qoo10：販売手数料6〜10%に決済手数料が含まれることをQoo10大学で確認しました。',

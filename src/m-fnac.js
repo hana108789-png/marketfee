@@ -1,7 +1,7 @@
 (function (root) {
   var SF = root.SF, F = SF.F, n = SF.n;
   SF.add({
-    id: 'fnac-fr', currency: 'EUR', flag: '🇫🇷', platform: 'Fnac Marketplace', region: 'FR', countries: ['FR'],
+    id: 'fnac-fr', updated: '2026-12-15', currency: 'EUR', flag: '🇫🇷', platform: 'Fnac Marketplace', region: 'FR', countries: ['FR'],
     slug: { en: 'fnac-fee-calculator', de: 'fnac-gebuehrenrechner', fr: 'fnac-calculateur-commission', it: 'fnac-calcolo-commissioni', es: 'fnac-calculadora-comisiones', nl: 'fnac-commissie-berekenen', ja: 'fnac-fee-calculator', ko: 'fnac-fee-calculator' },
     fields: [F.price(59.90), F.shipping(4.99), F.cost(30), F.shipCost(4.5),
       F.cat(['7|8|10', '6|10|10', '6.5|10|10', '7|10|10', '8|10|10', '8|8|10', '8|10|10', '13|16|16', '12|16|16', '12|16|16', '12|15|15', '14|15|15', '15|15|15', '15|15|15'], '7|8|10'),
