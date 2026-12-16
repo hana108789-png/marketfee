@@ -318,7 +318,8 @@ for (const lang of SF.LANGS) {
   const order = Object.keys(byCountry).sort((a, b) =>
     (b === home) - (a === home) || size(b) - size(a) || a.localeCompare(b));
   const hubNews = marketsIn(lang).flatMap(m => newsOf(m, lang).map(x => ({ m, x })))
-    .sort((a, b) => b.x.d.localeCompare(a.x.d)).slice(0, 8)
+    // Only 3: the hub is a menu (most visitors pick a calculator within seconds), so the list must stay on the first phone screen.
+    .sort((a, b) => b.x.d.localeCompare(a.x.d)).slice(0, 3)
     .map(({ m, x }) => `<li><time>${x.d}</time><a href="${pathOf(m, lang)}">${esc(pname(m, lang))}</a> – ${esc(x[lang])}</li>`);
   const hubBody = `<article>
 <h1>${esc(t.hubH1)}</h1>
