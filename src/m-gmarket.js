@@ -2,7 +2,7 @@
   var SF = root.SF, F = SF.F, n = SF.n;
   SF.add({
     id: 'gmarket-kr', updated: '2026-12-15',
-    news: [{ d: '2026-09-02', ko: '9월 2일부터 토스·하나페이·OK캐쉬백 등 가격비교·CPS 채널 경유 주문에 이용료 0% → 2% 추가. 계산기에 반영했습니다.', en: 'Since 2 Sep 2026, orders via price-comparison/CPS channels (e.g. Toss) pay an extra 2% fee (was 0%). Calculator updated.' }],
+    news: [{ d: '2026-09-02', ko: '토스·하나페이·OK캐쉬백 같은 가격비교·CPS 채널을 거쳐 들어온 주문에 이용료 2%가 새로 붙습니다.', en: 'Since 2 Sep 2026, orders via price-comparison/CPS channels (e.g. Toss) pay an extra 2% fee (was 0%). Calculator updated.' }],
     currency: 'KRW', flag: '', platform: 'Gmarket / Auction', region: 'KR', countries: ['KR'], names: {ko: 'G마켓·옥션'},
     slug: { en: 'gmarket-auction-fee-calculator', ko: 'gmarket-auction-fee-calculator' },
     fields: [F.price(29900), F.shipping(3000), F.cost(12000), F.shipCost(3000),

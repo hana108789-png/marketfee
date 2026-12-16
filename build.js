@@ -216,8 +216,9 @@ const faqLd = faq => `<script type="application/ld+json">${JSON.stringify({ '@co
 const sourcesLine = (m, lang) => `<p class="meta">${esc(SF.I18N[lang].updated)}: ${m.updated || SF.UPDATED} · ${esc(SF.I18N[lang].sources)}: ${m.sources.map(x => `<a href="${x.u}" rel="nofollow noopener" target="_blank">${esc(x.n)}</a>`).join(', ')}</p>`;
 // m.news: [{ d: 'YYYY-MM-DD', ko: '…', ja: '…' }] — fee changes a returning seller should see first, newest first.
 const newsOf = (m, lang) => (m.news || []).filter(x => x[lang]).sort((a, b) => b.d.localeCompare(a.d));
-const newsList = (h, items) => items.length ? `<div class="news"><b>🔔 ${esc(h)}</b><ul>${items.join('')}</ul></div>` : '';
-const newsBox = (m, lang) => newsList(SF.I18N[lang].newsH, newsOf(m, lang).map(x => `<li><time>${x.d}</time>${esc(x[lang])}</li>`));
+const newsList = (h, items) => items.length ? `<div class="news"><b>${esc(h)}</b><ul>${items.join('')}</ul></div>` : '';
+const newsDate = x => `<time datetime="${x.d}">${x.d.replace(/-/g, '.')}</time>`;
+const newsBox = (m, lang) => newsList(SF.I18N[lang].newsH, newsOf(m, lang).map(x => `<li>${newsDate(x)}${esc(x[lang])}</li>`));
 
 // Commission range straight from the category options — language-neutral, no translation needed.
 const rateRange = (m, lang) => {
@@ -320,7 +321,7 @@ for (const lang of SF.LANGS) {
   const hubNews = marketsIn(lang).flatMap(m => newsOf(m, lang).map(x => ({ m, x })))
     // Only 3: the hub is a menu (most visitors pick a calculator within seconds), so the list must stay on the first phone screen.
     .sort((a, b) => b.x.d.localeCompare(a.x.d)).slice(0, 3)
-    .map(({ m, x }) => `<li><time>${x.d}</time><a href="${pathOf(m, lang)}">${esc(pname(m, lang))}</a> – ${esc(x[lang])}</li>`);
+    .map(({ m, x }) => `<li>${newsDate(x)}<a href="${pathOf(m, lang)}">${esc(pname(m, lang))}</a> ${esc(x[lang])}</li>`);
   const hubBody = `<article>
 <h1>${esc(t.hubH1)}</h1>
 <p class="intro">${esc(t.hubIntro)}</p>

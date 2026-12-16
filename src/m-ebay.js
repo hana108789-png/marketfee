@@ -17,7 +17,7 @@
 
   SF.add({
     id: 'ebay-us', updated: '2026-12-15',
-    news: [{ d: '2026-10-14', en: 'Currency conversion charge up from 3% to 3.25% (US from 14 Oct; Korea/Japan sellers now too). Calculator updated.', ko: '환전 수수료 3% → 3.25% 인상(미국 셀러 10월 14일부터, 한국·일본 셀러도 현재 3.25%). 계산기에 반영했습니다.', ja: '為替換算手数料が3%→3.25%に引き上げ（米国は10月14日から、日本・韓国の出品者も現在3.25%）。計算ツールに反映しました。' }],
+    news: [{ d: '2026-10-14', en: 'Currency conversion charge up from 3% to 3.25% (US from 14 Oct; Korea/Japan sellers now too). Calculator updated.', ko: '환전 수수료가 3%에서 3.25%로 올랐습니다. 미국 셀러는 10월 14일부터 적용됐고, 한국·일본 셀러도 지금은 3.25%입니다.', ja: '為替換算手数料が3%→3.25%に引き上げ（米国は10月14日から、日本・韓国の出品者も現在3.25%）。計算ツールに反映しました。' }],
     currency: 'USD', flag: '', platform: 'eBay', region: 'US', countries: ['US'], names: { ko: '이베이', ja: 'eBay' }, primary: ['tax', 'intl'],
     slug: { en: 'ebay-fee-calculator', ko: 'ebay-fee-calculator', ja: 'ebay-fee-calculator' },
     fields: [F.price(49.99), F.shipping(0), F.cost(15), F.shipCost(10),

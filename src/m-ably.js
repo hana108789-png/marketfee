@@ -4,7 +4,7 @@
   // notice). Only 셀러스 lists a separate payment fee, so it rides along after "+" and derive() copies it into the payment field.
   var m = {
     id: 'ably-kr', updated: '2026-12-15',
-    news: [{ d: '2026-12-07', ko: '12월 7일 키즈 카테고리 신설 → 키즈 상품은 입점 유형과 상관없이 수수료 20%(VAT 별도, 결제 포함). 계산기에 반영했습니다.' }],
+    news: [{ d: '2026-12-07', ko: '키즈 카테고리가 새로 생겼습니다. 키즈 상품은 입점 방식과 관계없이 수수료 20%이고, 결제수수료는 포함, 부가세는 별도입니다.' }],
     currency: 'KRW', flag: '', platform: 'ABLY', region: 'KR', countries: ['KR'], names: { ko: '에이블리' },
     slug: { ko: 'ably-fee-calculator' },
     fields: [F.price(29900), F.shipping(0), F.cost(12000), F.shipCost(3000),

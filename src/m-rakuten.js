@@ -10,7 +10,7 @@
       es: 'Cuotas desde el 1/2/2027: Ganbare! ¥25k→34k, Standard ¥65k→90k, Mega Shop ¥130k→181k. Ya en la calculadora.',
       nl: 'Planprijzen per 1-2-2027: Ganbare! ¥25k→34k, Standard ¥65k→90k, Mega Shop ¥130k→181k. Al in de calculator.',
       ja: '2027年2月1日から月額出店料を改定：がんばれ！2万5千→3万4千円、スタンダード6万5千→9万円、メガショップ13万→18万1千円。計算に反映済み。',
-      ko: '2027년 2월 1일부터 월 출점료 인상: 간바레! 2만5천→3만4천 엔, 스탠다드 6만5천→9만 엔, 메가샵 13만→18만1천 엔. 계산기에 반영했습니다.' }],
+      ko: '2월부터 월 출점료가 오릅니다. 간바레 플랜은 25,000엔에서 34,000엔, 스탠다드는 65,000엔에서 90,000엔, 메가숍은 130,000엔에서 181,000엔이 됩니다.' }],
     currency: 'JPY', flag: '🇯🇵', platform: 'Rakuten Ichiba', region: 'JP', countries: ['JP'], names: {ja: '楽天市場',ko: '라쿠텐'}, primary: ['plan', 'tier', 'dev', 'sysfee'], rateNote: { key: 'sysfeeShort', lo: 2, hi: 7 },
     slug: { en: 'rakuten-ichiba-fee-calculator', de: 'rakuten-ichiba-gebuehrenrechner', fr: 'rakuten-ichiba-calculateur-commission', it: 'rakuten-ichiba-calcolo-commissioni', es: 'rakuten-ichiba-calculadora-comisiones', nl: 'rakuten-ichiba-commissie-berekenen', ja: 'rakuten-fee-calculator', ko: 'rakuten-fee-calculator' },
     fields: [F.price(4980), F.shipping(0), F.cost(2200), F.shipCost(700),

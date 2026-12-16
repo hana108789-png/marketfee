@@ -5,8 +5,8 @@
   // on shipping; Toss Pay payment fee by the card-law revenue tier on everything the buyer pays. All VAT 별도.
   var m = {
     id: 'toss-kr', updated: '2026-12-15',
-    news: [{ d: '2026-12-03', ko: '12월 3일부로 배송 품질 우수 인센티브(6%) 종료 → 판매수수료 8%로 일원화. 계산기에 반영했습니다.' },
-      { d: '2026-12-01', ko: '12월 1일 구매확정분부터 카드 결제수수료 차액정산 → 정산 때 영중소 요율 바로 적용(1.60~3.00% 그대로). 계산기에 반영했습니다.' }],
+    news: [{ d: '2026-12-03', ko: '배송 품질 우수 판매자에게 적용하던 6% 요율이 끝났습니다. 이제 판매수수료는 모두 8%입니다.' },
+      { d: '2026-12-01', ko: '12월 1일 구매확정분부터 카드 결제수수료 차액정산이 없어지고, 정산할 때 영세·중소 요율이 바로 적용됩니다. 요율(1.60~3.00%)은 그대로입니다.' }],
     currency: 'KRW', flag: '', platform: 'Toss Shopping', region: 'KR', countries: ['KR'], names: { ko: '토스쇼핑' },
     slug: { ko: 'toss-shopping-fee-calculator' },
     fields: [F.price(29900), F.shipping(3000), F.cost(12000), F.shipCost(3000),
