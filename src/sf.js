@@ -48,6 +48,21 @@
     if (m.derive) m.derive(v, k);
   };
 
+  // Saved inputs keep the rate of the day they were saved. When a category's rate has changed since,
+  // move them to today's rate, unless the visitor had typed a rate of their own.
+  SF.refreshRates = function (m, v, idx) {
+    m.fields.forEach(function (f) {
+      if (!f.sets) return;
+      var i = idx && idx[f.k] !== undefined ? idx[f.k] : f.o.map(function (o) { return String(o.v); }).indexOf(String(f.d));
+      var o = f.o[i], was = String(v[f.k]);
+      if (!o || String(o.v) === was) return;
+      var p = was.split('+')[0].split('|');
+      v[f.k] = o.v;
+      if (SF.n(v[f.sets]) === Number(p[Math.min(SF.n(v.cond), p.length - 1)])) SF.derive(m, v, f.k);
+    });
+    return v;
+  };
+
   SF.calc = function (m, v) {
     var n = SF.n;
     var rev = n(v.price) + n(v.shipping);

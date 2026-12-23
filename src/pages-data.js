@@ -5,7 +5,7 @@
   // One entry per page; `body` is an array of [heading, ...paragraphs] blocks.
   SF.PAGES = {
     about: {
-      updated: '2026-12-15',
+      updated: '2026-12-22',
       slug: { en: 'about', de: 'ueber-uns', fr: 'a-propos', it: 'chi-siamo', es: 'acerca-de', nl: 'over-ons', ja: 'about', ko: 'about' },
       s: {
         en: {
@@ -26,6 +26,7 @@
               'Marketplaces change their fees often, sometimes with little notice. The rates here are a starting point, not gospel, and every one of them is editable so you can put in the figure your own seller account shows.',
               'If you find a rate that is wrong or out of date, tell us and include where you saw the correct figure. Corrections are the most useful message we get.'],
             ['Recent checks and corrections',
+              '22 Dec 2026 — Corrections: our 11st and Gmarket/Auction category rates were too low. Most categories are 13 %, electronics 9 % and books 15 %; we had 6.5–12 % for most of them, taken from a single blog. Gmarket and Auction now follow the official ESM Plus tables, and 11st follows a transcription of its Seller Office table. The rates are treated as VAT-inclusive.',
               '15 Dec 2026 — Corrections: Coupang does not charge a separate payment fee; it is part of the category commission, and buyer-paid shipping carries 3 % plus VAT. Naver SmartStore’s order management fee tiers now reflect the 1 October 2025 cut (1.947–3.63 %).',
               '15 Dec 2026 — Rechecked the fees of all 18 marketplaces. Added Rakuten’s plan fees from 1 February 2027, the end of Toss Shopping’s 6 % incentive, Ably’s 20 % kids category, eBay’s 3.25 % currency conversion charge, Gmarket’s 2 % fee on price-comparison/CPS orders, bol’s new fixed fees, OTTO’s 10 % for shelf-stable and pet food, and TikTok Shop in NL, BE, AT and PL. Calculator pages now show a notice when a fee changes.',
               '7 Oct 2026 — Rakuten Ichiba: the official plan page lists R-Messe (¥3,000–5,000 a month) as free for now, so it was taken out of the fixed monthly cost.',
@@ -54,6 +55,7 @@
               '마켓은 수수료를 자주 바꾸고, 예고가 짧을 때도 많습니다. 여기 요율은 출발점이지 정답이 아니며, 모두 직접 수정할 수 있게 해두었습니다. 본인 판매자 센터에 나오는 숫자를 넣어서 쓰시면 됩니다.',
               '틀렸거나 오래된 요율을 발견하시면 알려주세요. 맞는 숫자를 어디서 보셨는지 함께 적어주시면 가장 도움이 됩니다.'],
             ['최근 확인·수정 내역',
+              '2026년 12월 22일 — 정정: 11번가와 G마켓·옥션의 카테고리 요율을 실제보다 낮게 적어 두었습니다. 대부분의 카테고리가 13%이고 가전은 9%, 도서는 15%인데, 블로그 한 곳의 표를 옮기면서 대부분 6.5~12%로 넣었습니다. G마켓과 옥션은 ESM Plus 공식 요율표에 맞췄고, 11번가는 셀러오피스 안내를 옮긴 자료를 기준으로 고쳤습니다. 요율은 부가세가 포함된 값으로 계산합니다.',
               '2026년 12월 15일 — 정정: 쿠팡은 결제수수료를 따로 받지 않습니다. 결제수수료는 카테고리 판매수수료에 포함돼 있고, 유료 배송비에 3%(부가세 별도)가 붙습니다. 네이버 스마트스토어 주문관리수수료는 2025년 10월 1일 인하(1.947~3.63%)를 반영했습니다.',
               '2026년 12월 15일 — 18개 마켓의 수수료를 다시 확인했습니다. 라쿠텐 2027년 2월 1일 월 출점료 인상, 토스쇼핑 배송 품질 우수 인센티브(6%) 종료, 에이블리 키즈 카테고리 20%, eBay 환전 수수료 3.25%, G마켓 가격비교·CPS 채널 경유 주문 2%, bol 건당 고정 수수료 인상, OTTO 상온 보관 식품·반려동물 사료 10%, TikTok Shop 네덜란드·벨기에·오스트리아·폴란드 오픈을 반영했습니다. 수수료가 바뀌면 계산기 페이지에 변경 소식을 띄웁니다.',
               '2026년 11월 3일 — 에이블리 계산기 추가. 에이블리 셀러스퀘어 공식 입점 안내 기준으로 셀러스 플랫폼 수수료 4% + 결제 수수료 3.96%, 라이프 16%, 뷰티 21%, 브랜드·4910 25%(모두 VAT 별도)를 반영했습니다. 셀러스 플랫폼 수수료를 3%로 적은 글이 많지만 공식 안내는 4%입니다. 원가·판매가로 마진율과 목표 마진율 판매가를 계산하는 마진율 계산기도 추가했습니다. 같은 날 토스쇼핑 계산기도 추가했습니다. 토스쇼핑 셀러 가이드 기준으로 상품 판매 수수료 8%(배송 품질 우수 6%, 광고 판매 0%)와 연매출 등급별 결제 수수료 1.60~3.00%(모두 VAT 별도)를 반영했습니다. 무신사 계산기도 추가했습니다. 무신사는 공개 수수료표 없이 브랜드별 계약 수수료를 쓰므로, 중소기업중앙회 2024년 실태조사의 무신사 평균 27.8%를 기본값으로 두고 계약 수수료를 직접 넣게 했습니다.',

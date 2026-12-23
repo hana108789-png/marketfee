@@ -1,195 +1,195 @@
 {
  "/": {
-  "hash": "0ccd70107ded0815",
-  "date": "2026-11-03"
+  "hash": "30ed0fd4b864a752",
+  "date": "2026-12-23"
  },
  "/de/": {
-  "hash": "1a4b3b5135b1d20c",
-  "date": "2026-11-03"
+  "hash": "49457bfd591993cf",
+  "date": "2026-12-16"
  },
  "/de/bol-gebuehrenrechner/": {
-  "hash": "ad3af1135f63cdf5",
-  "date": "2026-10-29"
+  "hash": "99d7537cfa1c78f4",
+  "date": "2026-12-16"
  },
  "/de/cdiscount-gebuehrenrechner/": {
-  "hash": "690f3d42aec78f17",
-  "date": "2026-10-29"
+  "hash": "8dd5146a8b17dd86",
+  "date": "2026-12-16"
  },
  "/de/datenschutz/": {
   "hash": "431c3ff4408f6c83",
   "date": "2026-09-29"
  },
  "/de/fnac-gebuehrenrechner/": {
-  "hash": "1970fd6b27850cb5",
-  "date": "2026-10-29"
+  "hash": "22dbb3e1a7bcf4f1",
+  "date": "2026-12-15"
  },
  "/de/kaufland-gebuehrenrechner/": {
-  "hash": "0592ebb06e4e09cb",
-  "date": "2026-10-29"
+  "hash": "44e20fc3635042a9",
+  "date": "2026-12-15"
  },
  "/de/kontakt/": {
   "hash": "489d552fe0d54b5d",
   "date": "2026-09-24"
  },
  "/de/marktplatz-gebuehren-vergleich-deutschland/": {
-  "hash": "180395f8f5b6ee7f",
-  "date": "2026-09-24"
+  "hash": "ac35a9b01adb9b78",
+  "date": "2026-12-15"
  },
  "/de/otto-gebuehrenrechner/": {
-  "hash": "849c834c5c05005f",
-  "date": "2026-10-29"
+  "hash": "763b687b649e692e",
+  "date": "2026-12-16"
  },
  "/de/tiktok-shop-gebuehren-rechner/": {
-  "hash": "c7e749c4445aadfd",
-  "date": "2026-10-29"
+  "hash": "bc53d8805738c817",
+  "date": "2026-12-16"
  },
  "/de/ueber-uns/": {
-  "hash": "db06031a5162c682",
-  "date": "2026-11-03"
+  "hash": "bef9e06ddc61406b",
+  "date": "2026-12-23"
  },
  "/en/11st-fee-calculator/": {
-  "hash": "9bf65fedb8c1ab1b",
-  "date": "2026-10-29"
+  "hash": "04547363d47d718d",
+  "date": "2026-12-23"
  },
  "/en/about/": {
-  "hash": "28089ba4e13f763e",
-  "date": "2026-11-03"
+  "hash": "7e6cc382e14fada9",
+  "date": "2026-12-23"
  },
  "/en/amazon-japan-fee-calculator/": {
-  "hash": "f4fa026a8124a903",
-  "date": "2026-10-29"
+  "hash": "a4ae95e9b7240448",
+  "date": "2026-12-23"
  },
  "/en/bol-fee-calculator/": {
-  "hash": "ad1b25f7ca655d82",
-  "date": "2026-10-29"
+  "hash": "9198b12747f12d95",
+  "date": "2026-12-23"
  },
  "/en/cdiscount-fee-calculator/": {
-  "hash": "cd4cf7c61f037b44",
-  "date": "2026-10-29"
+  "hash": "0b7ec926bf5dbe6d",
+  "date": "2026-12-23"
  },
  "/en/contact/": {
   "hash": "20fb6a10ae76d9b0",
   "date": "2026-09-24"
  },
  "/en/coupang-fee-calculator/": {
-  "hash": "fd7af194e8921c36",
-  "date": "2026-10-29"
+  "hash": "67d30f34d0cad017",
+  "date": "2026-12-23"
  },
  "/en/ebay-fee-calculator/": {
-  "hash": "68e77ce84b766930",
-  "date": "2026-10-29"
+  "hash": "e3d66d0aa75fdbce",
+  "date": "2026-12-23"
  },
  "/en/fnac-fee-calculator/": {
-  "hash": "bd2f6caec3467621",
-  "date": "2026-10-29"
+  "hash": "c62638e25b5b4a0f",
+  "date": "2026-12-23"
  },
  "/en/france-marketplace-fee-comparison/": {
-  "hash": "21cbb6f673f708b4",
-  "date": "2026-09-24"
+  "hash": "08d48c00e5f8e815",
+  "date": "2026-12-15"
  },
  "/en/germany-marketplace-fee-comparison/": {
-  "hash": "17e99e03eed0a759",
-  "date": "2026-09-24"
+  "hash": "850c873445b570be",
+  "date": "2026-12-15"
  },
  "/en/gmarket-auction-fee-calculator/": {
-  "hash": "ad5a45b0def17ebc",
-  "date": "2026-10-29"
+  "hash": "829a2a34439baf3f",
+  "date": "2026-12-23"
  },
  "/en/japan-marketplace-fee-comparison/": {
-  "hash": "2c7b3673633092a6",
-  "date": "2026-10-07"
+  "hash": "c015c433a84545c5",
+  "date": "2026-12-15"
  },
  "/en/kaufland-marketplace-fee-calculator/": {
-  "hash": "1d6179339e5fc522",
-  "date": "2026-10-29"
+  "hash": "491775930d2e56bc",
+  "date": "2026-12-23"
  },
  "/en/korea-marketplace-fee-comparison/": {
-  "hash": "709e8a78845dae42",
-  "date": "2026-09-24"
+  "hash": "2f0a5b370165d570",
+  "date": "2026-12-23"
  },
  "/en/naver-smartstore-fee-calculator/": {
-  "hash": "f9cb78f74d6cabac",
-  "date": "2026-11-03"
+  "hash": "d18d60740773cb56",
+  "date": "2026-12-23"
  },
  "/en/otto-market-fee-calculator/": {
-  "hash": "eed750eeff99a738",
-  "date": "2026-10-29"
+  "hash": "e3529468041e07c9",
+  "date": "2026-12-23"
  },
  "/en/privacy/": {
   "hash": "d31ffc7430754641",
   "date": "2026-09-29"
  },
  "/en/qoo10-japan-fee-calculator/": {
-  "hash": "1ff4c35c54d46965",
-  "date": "2026-10-29"
+  "hash": "604789ec2dbadc00",
+  "date": "2026-12-23"
  },
  "/en/rakuten-ichiba-fee-calculator/": {
-  "hash": "62ed133d81df6d57",
-  "date": "2026-10-29"
+  "hash": "22e381699884a898",
+  "date": "2026-12-23"
  },
  "/en/tiktok-shop-fee-calculator/": {
-  "hash": "b925670eea9c5cdc",
-  "date": "2026-10-29"
+  "hash": "1429c030884dfe75",
+  "date": "2026-12-23"
  },
  "/en/yahoo-shopping-japan-fee-calculator/": {
-  "hash": "a1974f7951eb4cc6",
-  "date": "2026-10-29"
+  "hash": "d0bf36b0735828f4",
+  "date": "2026-12-23"
  },
  "/es/": {
-  "hash": "7360d5497950dcf9",
-  "date": "2026-11-03"
+  "hash": "f9c50feabe75eb43",
+  "date": "2026-12-16"
  },
  "/es/acerca-de/": {
-  "hash": "67d0afb52c45cb21",
-  "date": "2026-11-03"
+  "hash": "5a9cb54fe6713cc5",
+  "date": "2026-12-23"
  },
  "/es/bol-calculadora-comisiones/": {
-  "hash": "0110540c4edb9d3d",
-  "date": "2026-10-29"
+  "hash": "53c02edf18e9578a",
+  "date": "2026-12-16"
  },
  "/es/cdiscount-calculadora-comisiones/": {
-  "hash": "39746086e98e25f6",
-  "date": "2026-10-29"
+  "hash": "404b772ea4e26fa0",
+  "date": "2026-12-16"
  },
  "/es/contacto/": {
   "hash": "baadb5dfd7a8f1f3",
   "date": "2026-09-24"
  },
  "/es/fnac-calculadora-comisiones/": {
-  "hash": "93d9c56095a317c3",
-  "date": "2026-10-29"
+  "hash": "7ee9ec1cea4ad0a4",
+  "date": "2026-12-15"
  },
  "/es/kaufland-calculadora-comisiones/": {
-  "hash": "9f4d3eeab68d9132",
-  "date": "2026-10-29"
+  "hash": "84ad80f4151865ff",
+  "date": "2026-12-15"
  },
  "/es/privacidad/": {
   "hash": "3147c8851e48b456",
   "date": "2026-09-29"
  },
  "/es/tiktok-shop-calculadora-comisiones/": {
-  "hash": "ec426256bbf6cdc7",
-  "date": "2026-10-29"
+  "hash": "da63b39f7365d699",
+  "date": "2026-12-16"
  },
  "/fr/": {
-  "hash": "f9f333711cde989a",
-  "date": "2026-11-03"
+  "hash": "323dfc4afe343fd8",
+  "date": "2026-12-16"
  },
  "/fr/a-propos/": {
-  "hash": "68567e9dd5cc61a9",
-  "date": "2026-11-03"
+  "hash": "8d27633854622cbb",
+  "date": "2026-12-23"
  },
  "/fr/bol-calculateur-commission/": {
-  "hash": "20854ebf3fea6663",
-  "date": "2026-10-29"
+  "hash": "102c181e00531d97",
+  "date": "2026-12-16"
  },
  "/fr/cdiscount-calculateur-commission/": {
-  "hash": "caf7b15f1a134ddc",
-  "date": "2026-10-29"
+  "hash": "9e0695bd673adc52",
+  "date": "2026-12-16"
  },
  "/fr/comparatif-frais-marketplaces-france/": {
-  "hash": "1c0f849c4f26d2ba",
-  "date": "2026-09-24"
+  "hash": "1828ab0b29bbacc9",
+  "date": "2026-12-15"
  },
  "/fr/confidentialite/": {
   "hash": "18927b6f0ac4c781",
@@ -200,235 +200,235 @@
   "date": "2026-09-24"
  },
  "/fr/fnac-calculateur-commission/": {
-  "hash": "1d7a29b4a4b83f23",
-  "date": "2026-10-29"
+  "hash": "7ec6d0bed680b31b",
+  "date": "2026-12-15"
  },
  "/fr/kaufland-calculateur-commission/": {
-  "hash": "b2e529d50436ab35",
-  "date": "2026-10-29"
+  "hash": "d81617d53542e8fb",
+  "date": "2026-12-15"
  },
  "/fr/tiktok-shop-calculateur-commission/": {
-  "hash": "c31b945816749a9e",
-  "date": "2026-10-29"
+  "hash": "8a67c9aa14dc2e42",
+  "date": "2026-12-16"
  },
  "/it/": {
-  "hash": "8f1be2b26d0759aa",
-  "date": "2026-11-03"
+  "hash": "00bcb9f07ecbfe2d",
+  "date": "2026-12-16"
  },
  "/it/bol-calcolo-commissioni/": {
-  "hash": "8374e267fe868e21",
-  "date": "2026-10-29"
+  "hash": "3478d4dff6346d77",
+  "date": "2026-12-16"
  },
  "/it/cdiscount-calcolo-commissioni/": {
-  "hash": "0a9ccda37ee6f01b",
-  "date": "2026-10-29"
+  "hash": "eca0bec3aca43bf8",
+  "date": "2026-12-16"
  },
  "/it/chi-siamo/": {
-  "hash": "7d3bbaaed9e35f4a",
-  "date": "2026-11-03"
+  "hash": "055294aeb80fc4d3",
+  "date": "2026-12-23"
  },
  "/it/contatti/": {
   "hash": "527ced5c7b202f67",
   "date": "2026-09-24"
  },
  "/it/fnac-calcolo-commissioni/": {
-  "hash": "7b684a8bce88c204",
-  "date": "2026-10-29"
+  "hash": "31343895998c22f2",
+  "date": "2026-12-15"
  },
  "/it/kaufland-calcolo-commissioni/": {
-  "hash": "29270716edcce1e3",
-  "date": "2026-10-29"
+  "hash": "778f86ef38125ee3",
+  "date": "2026-12-15"
  },
  "/it/privacy/": {
   "hash": "48caeaf89a0df556",
   "date": "2026-09-29"
  },
  "/it/tiktok-shop-calcolo-commissioni/": {
-  "hash": "ec0e25f8ab4af75d",
-  "date": "2026-10-29"
+  "hash": "1352562eff9ffe43",
+  "date": "2026-12-16"
  },
  "/ja/": {
-  "hash": "7886be337bb918fb",
-  "date": "2026-11-03"
+  "hash": "7597382dd9cda288",
+  "date": "2026-12-16"
  },
  "/ja/about/": {
-  "hash": "cbbc2fdfec38c380",
-  "date": "2026-11-03"
+  "hash": "3c53813252f9dae0",
+  "date": "2026-12-23"
  },
  "/ja/amazon-fee-calculator/": {
-  "hash": "4a37469762257b23",
-  "date": "2026-10-29"
+  "hash": "1160cb4aed05fab2",
+  "date": "2026-12-15"
  },
  "/ja/contact/": {
   "hash": "48d12d6724d16b2c",
   "date": "2026-09-24"
  },
  "/ja/coupang-fee-calculator/": {
-  "hash": "4313a26f6d81be66",
-  "date": "2026-10-29"
+  "hash": "872f1ee0999909e3",
+  "date": "2026-12-23"
  },
  "/ja/ebay-fee-calculator/": {
-  "hash": "92b6a9900f8aae38",
-  "date": "2026-10-29"
+  "hash": "79cc5545c0f7ebe6",
+  "date": "2026-12-16"
  },
  "/ja/japan-marketplace-fee-comparison/": {
-  "hash": "a3e977d4674e707b",
-  "date": "2026-10-07"
+  "hash": "a2f8bfb28ac91720",
+  "date": "2026-12-15"
  },
  "/ja/privacy/": {
   "hash": "15a6754d62fa74d2",
   "date": "2026-09-29"
  },
  "/ja/qoo10-fee-calculator/": {
-  "hash": "31cda14a55d4fc63",
-  "date": "2026-10-29"
+  "hash": "b7a39d2265a7e00c",
+  "date": "2026-12-15"
  },
  "/ja/qoo10-fees/": {
-  "hash": "82dd2a9a6835024c",
-  "date": "2026-10-29"
+  "hash": "0c085c004dc5fdd1",
+  "date": "2026-12-15"
  },
  "/ja/rakuten-fee-calculator/": {
-  "hash": "166a0c818ba650d7",
-  "date": "2026-10-29"
+  "hash": "3a82fc8938d85568",
+  "date": "2026-12-16"
  },
  "/ja/rakuten-fees/": {
-  "hash": "b7fe3a3e7668cf4e",
-  "date": "2026-10-29"
+  "hash": "bbf2a519265ad60f",
+  "date": "2026-12-16"
  },
  "/ja/yahoo-shopping-fee-calculator/": {
-  "hash": "0b530162cbc73c14",
-  "date": "2026-10-29"
+  "hash": "38dc5a79a5164682",
+  "date": "2026-12-16"
  },
  "/ja/yahoo-shopping-fees/": {
-  "hash": "06e80e3fda645664",
-  "date": "2026-10-29"
+  "hash": "de5a0d2fadc5ccf9",
+  "date": "2026-12-16"
  },
  "/ko/": {
-  "hash": "5b1772f97957d7fb",
-  "date": "2026-11-03"
+  "hash": "6ca8f70c99987c4f",
+  "date": "2026-12-23"
  },
  "/ko/11st-fee-calculator/": {
-  "hash": "30f136f5b6e5c1e9",
-  "date": "2026-11-03"
+  "hash": "c6275cb5110965c7",
+  "date": "2026-12-23"
  },
  "/ko/11st-fees/": {
-  "hash": "2b74767ff623d298",
-  "date": "2026-10-29"
+  "hash": "750b06bac4f6cd67",
+  "date": "2026-12-23"
  },
  "/ko/ably-fee-calculator/": {
-  "hash": "7ad905d3e6eeebd4",
-  "date": "2026-11-03"
+  "hash": "a3b2e66299a50d11",
+  "date": "2026-12-23"
  },
  "/ko/about/": {
-  "hash": "576d7fcbeac142e4",
-  "date": "2026-11-03"
+  "hash": "c01d2e42c8a727ff",
+  "date": "2026-12-23"
  },
  "/ko/amazon-japan-fee-calculator/": {
-  "hash": "98312e1119e0abb7",
-  "date": "2026-11-03"
+  "hash": "8529316b1e70903c",
+  "date": "2026-12-23"
  },
  "/ko/contact/": {
   "hash": "3867e80492185597",
   "date": "2026-09-24"
  },
  "/ko/coupang-fee-calculator/": {
-  "hash": "bb04177ed75ab771",
-  "date": "2026-12-15"
+  "hash": "55b6a5fce1cac894",
+  "date": "2026-12-23"
  },
  "/ko/coupang-fees/": {
-  "hash": "6d541e2024d92632",
-  "date": "2026-10-29"
+  "hash": "b0e4fd7b66df09f6",
+  "date": "2026-12-16"
  },
  "/ko/ebay-fee-calculator/": {
-  "hash": "a93fcd4398027a29",
-  "date": "2026-11-03"
+  "hash": "89c4c8137de16ff4",
+  "date": "2026-12-23"
  },
  "/ko/gmarket-auction-fee-calculator/": {
-  "hash": "68efb1a365e4d1dd",
-  "date": "2026-11-03"
+  "hash": "984068e98f268d93",
+  "date": "2026-12-23"
  },
  "/ko/gmarket-auction-fees/": {
-  "hash": "df452ab3fcc9cde4",
-  "date": "2026-10-29"
+  "hash": "ae7d73e15c2dbad3",
+  "date": "2026-12-23"
  },
  "/ko/korea-marketplace-fee-comparison/": {
-  "hash": "e5b57d9f98140772",
-  "date": "2026-09-24"
+  "hash": "1f1b11ab115e1434",
+  "date": "2026-12-23"
  },
  "/ko/margin-calculator/": {
-  "hash": "7726c61ced9d0800",
-  "date": "2026-11-03"
+  "hash": "7aa82c4321bd185d",
+  "date": "2026-12-23"
  },
  "/ko/musinsa-fee-calculator/": {
-  "hash": "0b57f0d0ba518ca8",
-  "date": "2026-11-03"
+  "hash": "361071151f378b47",
+  "date": "2026-12-23"
  },
  "/ko/naver-smartstore-fee-calculator/": {
-  "hash": "e1e04d13887686a1",
-  "date": "2026-11-03"
+  "hash": "538c16ed14194af7",
+  "date": "2026-12-23"
  },
  "/ko/naver-smartstore-fees/": {
-  "hash": "55855620a44b3c0d",
-  "date": "2026-12-15"
+  "hash": "3d467b44947ce207",
+  "date": "2026-12-23"
  },
  "/ko/privacy/": {
   "hash": "02495d915a649937",
   "date": "2026-12-15"
  },
  "/ko/qoo10-japan-fee-calculator/": {
-  "hash": "6c99f5672f36640d",
-  "date": "2026-11-03"
+  "hash": "dd6bcd88ed654982",
+  "date": "2026-12-23"
  },
  "/ko/qoo10-japan-fees/": {
-  "hash": "c59e79cbdb834119",
-  "date": "2026-11-16"
+  "hash": "0f03bf9a805197a9",
+  "date": "2026-12-15"
  },
  "/ko/rakuten-fee-calculator/": {
-  "hash": "fd3e91e9eab95221",
-  "date": "2026-11-03"
+  "hash": "deeda6501f25083b",
+  "date": "2026-12-23"
  },
  "/ko/toss-shopping-fee-calculator/": {
-  "hash": "de05c8959faeeda7",
-  "date": "2026-11-03"
+  "hash": "a9de09a85a9e1489",
+  "date": "2026-12-23"
  },
  "/nl/": {
-  "hash": "e4119f93fd39e6cb",
-  "date": "2026-11-03"
+  "hash": "68a694dfb2555c49",
+  "date": "2026-12-16"
  },
  "/nl/bol-commissie-berekenen/": {
-  "hash": "950be25ba5f5fcc5",
-  "date": "2026-10-29"
+  "hash": "8a6dc7352370972d",
+  "date": "2026-12-16"
  },
  "/nl/bol-commissies/": {
-  "hash": "0f22fd95bdeb98ba",
-  "date": "2026-10-29"
+  "hash": "2571147f2095d3b4",
+  "date": "2026-12-16"
  },
  "/nl/cdiscount-commissie-berekenen/": {
-  "hash": "7387a4b6c278b305",
-  "date": "2026-10-29"
+  "hash": "ecae3086dc5ff3c7",
+  "date": "2026-12-16"
  },
  "/nl/contact/": {
   "hash": "a68e4445d79ebc71",
   "date": "2026-09-24"
  },
  "/nl/fnac-commissie-berekenen/": {
-  "hash": "291d788c54d23614",
-  "date": "2026-10-29"
+  "hash": "7c7d019fecb5ffa9",
+  "date": "2026-12-15"
  },
  "/nl/kaufland-commissie-berekenen/": {
-  "hash": "de70befaa610148e",
-  "date": "2026-10-29"
+  "hash": "8b8eca687a33b2f5",
+  "date": "2026-12-15"
  },
  "/nl/over-ons/": {
-  "hash": "837356eb60cb088b",
-  "date": "2026-11-03"
+  "hash": "7cd01a851fa29599",
+  "date": "2026-12-23"
  },
  "/nl/privacy/": {
   "hash": "907feb8ae55c7990",
   "date": "2026-09-29"
  },
  "/nl/tiktok-shop-commissie-berekenen/": {
-  "hash": "ac4cee2b69cb195d",
-  "date": "2026-10-29"
+  "hash": "703c7c4e4f4ca0ec",
+  "date": "2026-12-16"
  }
 }

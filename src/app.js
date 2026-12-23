@@ -63,7 +63,7 @@ function init(id, lang) {
   function items() {
     var a = [];
     try { a = JSON.parse(localStorage.getItem(SKEY) || '[]'); } catch (e) {}
-    return a.map(function (x) { var o = SF.defaults(m); for (var k in x.v) if (k in o) o[k] = x.v[k]; return { n: x.n, v: o, i: x.i || {} }; });
+    return a.map(function (x) { var o = SF.defaults(m); for (var k in x.v) if (k in o) o[k] = x.v[k]; return { n: x.n, v: SF.refreshRates(m, o, x.i), i: x.i || {} }; });
   }
   function list() { box.querySelector('ul').innerHTML = SF.savedHtml(m, lang, items()); }
   box.addEventListener('click', function (e) {
@@ -91,6 +91,7 @@ function init(id, lang) {
   // Restore anything the visitor set before, then redraw only if it differs from the static HTML.
   try { var st = JSON.parse(localStorage.getItem(KEY) || 'null'); if (st) { for (var k in st) if (k in v) { if (String(st[k]) !== String(v[k])) pristine = false; v[k] = st[k]; } } } catch (e) {}
   try { var si = JSON.parse(localStorage.getItem(KEY + ':i') || 'null'); if (si) { idx = si; pristine = false; } } catch (e) {}
+  SF.refreshRates(m, v, idx);
   var before = JSON.stringify(v);
   SF.loadProduct(m.currency, v);
   if (JSON.stringify(v) !== before) pristine = false;
