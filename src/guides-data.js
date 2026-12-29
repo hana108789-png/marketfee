@@ -9,9 +9,9 @@
     'coupang-kr': {
       ko: {
         slug: 'coupang-fees',
-        title: '쿠팡 수수료 총정리 2026 – 판매·배송비 수수료, 로켓그로스(판매자로켓) 수수료',
-        desc: '2026년 쿠팡 수수료를 항목별로 정리했습니다. 판매수수료 4~10.9%(결제수수료 포함), 유료 배송비 3%, 부가세, 월 이용료 55,000원, 로켓그로스 사이즈별 입출고비·배송비와 계산 예시.',
-        h1: '쿠팡 수수료 총정리 (2026년)',
+        title: '쿠팡 수수료 총정리 {Y} – 판매·배송비 수수료, 로켓그로스(판매자로켓) 수수료',
+        desc: '{Y}년 쿠팡 수수료를 항목별로 정리했습니다. 판매수수료 4~10.9%(결제수수료 포함), 유료 배송비 3%, 부가세, 월 이용료 55,000원, 로켓그로스 사이즈별 입출고비·배송비와 계산 예시.',
+        h1: '쿠팡 수수료 총정리 ({Y}년)',
         lead: '쿠팡에서 물건 하나를 팔면 정산금에서 정확히 무엇이 얼마나 빠지는지, 판매자 배송과 로켓그로스로 나눠 항목별로 정리했습니다. 결제수수료를 따로 더하는지, 배송비에 무엇이 붙는지처럼 자료마다 달라 헷갈리기 쉬운 부분을 특히 짚었습니다.',
         updated: '2026-12-15',
         body: [
@@ -75,9 +75,9 @@
     'naver-kr': {
       ko: {
         slug: 'naver-smartstore-fees',
-        title: '네이버 스마트스토어(스토어팜) 수수료 2026 총정리 | 2.73%+1.95~3.63%, 카테고리 무관',
+        title: '네이버 스마트스토어(스토어팜) 수수료 {Y} 총정리 | 2.73%+1.95~3.63%, 카테고리 무관',
         desc: '판매수수료 2.73%(셀러 링크 0.91%)에 매출 등급별 주문관리수수료 1.947~3.63%, 합계 약 4.7~6.4%. 카테고리별 차이 없음. 29,900원 상품 순이익 16,361원 계산 예시와 끝난 신규 지원(스타트 제로)까지.',
-        h1: '네이버 스마트스토어 수수료 총정리 (2026년)',
+        h1: '네이버 스마트스토어 수수료 총정리 ({Y}년)',
         lead: '스마트스토어 수수료는 요율표 한 장으로 끝나지 않습니다. 주문이 어디서 들어왔는지, 연 매출이 얼마인지에 따라 같은 상품의 수수료가 달라지기 때문입니다. 2025년 6월 개편 이후 기준으로 두 층의 구조를 풀어서 정리했습니다.',
         updated: '2026-12-15',
         body: [
@@ -133,9 +133,9 @@
     'bol-nl': {
       nl: {
         slug: 'bol-commissies',
-        title: 'bol.com commissies 2026: alle kosten per verkocht artikel',
+        title: 'bol.com commissies {Y}: alle kosten per verkocht artikel',
         desc: 'Wat bol.com per artikel rekent: vast bedrag per prijsklasse, percentage per categorie (4,1–20,7 %), 21 % btw en de mediatoeslag. Met rekenvoorbeelden.',
-        h1: 'bol.com commissies (2026): wat je per artikel betaalt',
+        h1: 'bol.com commissies ({Y}): wat je per artikel betaalt',
         lead: 'Bij bol betaal je geen abonnement, maar wel bij elke verkoop. Wat er dan precies van je verkoopprijs afgaat, hangt af van de prijs, de categorie en of je btw kunt aftrekken. Hieronder staat elk onderdeel apart, met bedragen.',
         updated: '2026-12-15',
         body: [
@@ -169,7 +169,7 @@
           { label: 'Boeken en media 12,4 % (vast € 1,85 boven € 20)', v: { cat: '12.4+0+1', commission: 12.4 } }
         ],
         faq: [
-          { q: 'Hoeveel commissie rekent bol.com in 2026?', a: 'Een vast bedrag per verkocht artikel (€ 0,25 tot en met € 10, € 0,45 tussen € 10 en € 20, € 0,95 daarboven; grote elektronica € 3,09) plus een percentage van de verkoopprijs per categorie, standaard 12,4 % en variërend van 4,1 % tot 20,7 %. Daar komt 21 % btw over de commissie bij.' },
+          { q: 'Hoeveel commissie rekent bol.com in {Y}?', a: 'Een vast bedrag per verkocht artikel (€ 0,25 tot en met € 10, € 0,45 tussen € 10 en € 20, € 0,95 daarboven; grote elektronica € 3,09) plus een percentage van de verkoopprijs per categorie, standaard 12,4 % en variërend van 4,1 % tot 20,7 %. Daar komt 21 % btw over de commissie bij.' },
           { q: 'Betaal ik bol.com ook als ik niets verkoop?', a: 'Nee. Er is geen abonnement of maandbedrag. De commissie wordt alleen berekend over artikelen die daadwerkelijk verkocht zijn.' },
           { q: 'Kan ik de btw over de commissie terugvragen?', a: 'Ja, als je btw-plichtig bent: dan is de 21 % over de commissie voorbelasting. Val je onder de KOR, dan niet, en is de btw een kostenpost die je in je marge moet meerekenen.' },
           { q: 'Loont het om net onder € 20 te prijzen?', a: 'Vaak wel. Boven € 20 stijgt het vaste bedrag van € 0,45 naar € 0,95 per artikel. Voor een artikel rond die grens scheelt € 19,95 tegenover € 20,05 dus € 0,50 aan vast bedrag, terwijl het percentage nauwelijks verandert. Reken het na met je eigen inkoop en verzendkosten.' }
@@ -180,9 +180,9 @@
     'rakuten-jp': {
       ja: {
         slug: 'rakuten-fees',
-        title: '楽天市場の手数料まとめと計算例 2026 – 販売手数料率・出店料・楽天ペイ',
+        title: '楽天市場の手数料まとめと計算例 {Y} – 販売手数料率・出店料・楽天ペイ',
         desc: '楽天市場の費用を固定費（月額出店料）と売上連動費（販売手数料にあたるシステム利用料2〜7%・楽天ペイ・ポイント原資）に分けて整理。注文数別の計算例、出店費用・個人出店のQ&A。',
-        h1: '楽天市場の手数料まとめ（2026年版）',
+        h1: '楽天市場の手数料まとめ（{Y}年版）',
         lead: '楽天市場の費用は「何%」の一言では答えられません。毎月決まって出ていく固定費と、売れた分だけかかる変動費が重なり、しかもプランと売上規模で料率が動くからです。ここでは費用をひとつずつ分け、1件の注文あたりいくらになるかまで落として整理しました。',
         updated: '2026-12-15',
         body: [
@@ -283,9 +283,9 @@
     '11st-kr': {
       ko: {
         slug: '11st-fees',
-        title: '11번가 수수료 총정리 2026 – 판매수수료·배송비 수수료·서버이용료',
+        title: '11번가 수수료 총정리 {Y} – 판매수수료·배송비 수수료·서버이용료',
         desc: '11번가 판매수수료는 대부분 13%(가전 9%, 도서 15%)로 판매가에만 붙습니다. 배송비 3.3%, 외부 유입 제휴수수료 2%, 월 서버이용료 77,000원의 조건과 실제 계산 예시를 정리했습니다.',
-        h1: '11번가 수수료 총정리 (2026년)',
+        h1: '11번가 수수료 총정리 ({Y}년)',
         lead: '11번가 수수료는 네이버와 기준 금액부터 다릅니다. 판매수수료는 판매가에만 붙고 배송비에는 따로 3.3%가 붙으며, 주문이 어디서 들어왔는지와 전월 거래액에 따라 항목이 더해집니다. 항목별로 얼마가 빠지는지 정리했습니다.',
         updated: '2026-12-22',
         body: [
@@ -341,9 +341,9 @@
     'gmarket-kr': {
       ko: {
         slug: 'gmarket-auction-fees',
-        title: 'G마켓·옥션 수수료 총정리 2026 – 서비스이용료·배송비 수수료',
+        title: 'G마켓·옥션 수수료 총정리 {Y} – 서비스이용료·배송비 수수료',
         desc: 'G마켓과 옥션은 ESM Plus에서 같은 수수료 체계를 씁니다. 카테고리별 서비스이용료(대부분 13%, 가전 9%, 도서 15%), 유료배송 배송비 3.3%, 부가세 처리와 실제 계산 예시를 정리했습니다.',
-        h1: 'G마켓·옥션 수수료 총정리 (2026년)',
+        h1: 'G마켓·옥션 수수료 총정리 ({Y}년)',
         lead: 'G마켓과 옥션은 ESM Plus 하나로 운영되고 수수료 체계도 같습니다. 여기서는 판매수수료를 서비스이용료라고 부르는데, 이름만 다를 뿐 카테고리별로 판매가에 붙는 수수료입니다. 항목별로 얼마가 빠지는지 정리했습니다.',
         updated: '2026-12-22',
         body: [
@@ -393,9 +393,9 @@
     'qoo10-jp': {
       ja: {
         slug: 'qoo10-fees',
-        title: 'Qoo10の手数料まとめ 2026 – 販売手数料6〜10%・メガ割・振込手数料',
+        title: 'Qoo10の手数料まとめ {Y} – 販売手数料6〜10%・メガ割・振込手数料',
         desc: 'Qoo10（日本）の出店費用を整理。初期費用・月額0円、カテゴリ別販売手数料6〜10%、手数料の消費税、メガ割の追加1〜1.5%、振込手数料150円。3,980円の商品1件で残る金額の計算例つき。',
-        h1: 'Qoo10の手数料まとめ（2026年版）',
+        h1: 'Qoo10の手数料まとめ（{Y}年版）',
         lead: 'Qoo10は初期費用も月額費用もかからず、売れたときだけ手数料がかかります。仕組みは単純ですが、メガ割に参加するか、出金をどのくらいまとめるか、どのカテゴリで売るかで、1件あたりに残る金額は変わります。3,980円の商品を例に、項目ごとにいくら引かれるかを整理しました。',
         updated: '2026-12-15',
         body: [
@@ -453,19 +453,21 @@
       },
       ko: {
         slug: 'qoo10-japan-fees',
-        title: '큐텐 재팬(Qoo10 일본) 수수료 2026 | 판매수수료 6~10%, 소비세·메가할인',
+        title: '큐텐 재팬(Qoo10 일본) 수수료 {Y} | 판매수수료 6~10%, 소비세·메가할인',
         desc: 'Qoo10 일본 판매수수료는 카테고리별 6~10%이고 배송비를 포함한 금액에 붙습니다. 수수료 소비세 10%, 메가할인 추가 1~1.5%, 출금 수수료 150엔과 한국 셀러 기준 계산 예시를 정리했습니다.',
-        h1: 'Qoo10 일본(큐텐 재팬) 수수료 총정리 (2026년)',
-        lead: 'Qoo10 일본은 입점비와 월 이용료가 없고 팔릴 때만 수수료가 나갑니다. 구조는 단순하지만 한국 셀러에게는 쿠팡·11번가와 다른 점이 있습니다. 수수료가 배송비까지 포함한 금액에 붙고, 수수료에 붙는 일본 소비세는 대개 비용이 되며, 국제배송비가 마진을 크게 좌우합니다. 3,980엔 상품을 예로 항목별로 얼마가 빠지는지 정리했습니다.',
-        updated: '2026-12-15',
+        h1: 'Qoo10 일본(큐텐 재팬) 수수료 총정리 ({Y}년)',
+        lead: '판매수수료는 카테고리별 6~10%이고 패션·뷰티·식품은 10%입니다. 출금할 때마다 150엔이 들고, 입점비와 월 이용료는 없습니다. 한국에서 일본으로 직접 보내면 +2%와 수수료 소비세 10%가 더 붙어서, 3,980엔짜리 상품(10% 카테고리)을 팔면 수수료로 약 533엔이 빠집니다.',
+        updated: '2026-12-28',
         body: [
-          ['한눈에 보기',
-            'Qoo10 일본의 수수료는 두 가지가 기본입니다. 팔릴 때 붙는 카테고리별 판매수수료 6~10%(결제수수료 포함)와, 판매대금을 출금할 때마다 붙는 150엔입니다. 입점비와 월 고정비는 0원이라 주문이 적은 초기에도 고정비 부담이 없습니다.',
-            '판매수수료에는 일본 소비세 10%가 별도로 붙습니다. 메가할인(메가와리)에 참여하면 +1%, Qoo10 부담 할인까지 참여하면 추가 +0.5%, 예약판매·발송 지연 상품은 +2%, Qoo10 외부 광고·최저가 코너 경유 매출은 +1%, 한국 등 일본 밖에서 출고하거나 정산 계좌가 일본 외이면 +2%가 더해집니다. 광고비와 물류비는 여기에 포함되지 않습니다.'],
           ['판매수수료: 카테고리별 6~10%',
-            '여성·남성 패션, 뷰티·코스메틱, 식품 등 주요 카테고리 대부분이 10%이고, 드러그스토어·가드닝/DIY·반려동물·자동차용품·유아/완구 9%, 가전·PC·게임·카메라·자전거 8%, 골프·맥주·악기·CD/DVD·티켓은 6%입니다. 한국 셀러가 많이 진출하는 패션과 뷰티는 대부분 10% 구간입니다.',
+            '상품가에 옵션가와 배송비를 더한 금액에 아래 요율이 붙습니다. 결제수수료는 여기에 포함되어 있습니다.',
             '@rates',
             '3,980엔 상품이면 10% 카테고리는 398엔, 8%는 318엔, 6%는 239엔입니다.'],
+          ['판매수수료에 더 붙는 것',
+            '수수료 소비세: 판매수수료의 10%가 별도로 붙습니다.',
+            '해외 출고: 한국 등 일본 밖에서 출고하거나 정산 계좌가 일본 외이면 +2%입니다.',
+            '메가할인(메가와리): 참여하면 +1%, Qoo10 부담 할인까지 참여하면 +1.5%입니다.',
+            '그 밖에 예약판매·발송 지연 상품은 +2%, Qoo10 외부 광고·최저가 코너를 거친 매출은 +1%입니다. 광고비와 물류비는 별도입니다.'],
           ['배송비를 따로 받아도 수수료는 같다',
             'Qoo10 판매수수료의 기준은 상품가에 옵션가와 배송비를 더한 금액입니다. 그래서 3,980엔에 배송비 600엔을 따로 받든, 4,580엔 무료배송으로 팔든 판매수수료는 458엔으로 같고 남는 돈도 같습니다.',
             '11번가·G마켓은 배송비에 3.3%만 붙어서 배송비를 따로 받는 편이 유리했지만, Qoo10에서는 그 차이가 없습니다. 배송비 표시는 수수료가 아니라 구매자에게 어떻게 보일지를 기준으로 정하면 됩니다.'],
@@ -494,6 +496,7 @@
         example: [
           { label: '10% 카테고리 · 일본 과세사업자', v: {} },
           { label: '10% · 한국 셀러 (소비세가 비용)', v: { vat: '10' } },
+          { label: '한국 셀러 · 한국에서 직접 발송 (+2%)', v: { vat: '10', extraPct: '2' } },
           { label: '한국 셀러 · 메가할인 참여 (+1%)', v: { vat: '10', extraPct: '1' } },
           { label: '한국 셀러 · 실제 배송비 1,200엔', v: { vat: '10', shipCost: 1200 } },
           { label: '한국 셀러 · PC·주변기기 8%', v: { vat: '10', cat: '8', commission: 8 } },

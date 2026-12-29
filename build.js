@@ -9,6 +9,12 @@ require('./src/pages-data.js'); // site pages only — no need to ship these to 
 require('./src/guides-data.js'); // informational guides, also build-time only
 const SF = global.SF;
 
+// {Y} in titles, headings and descriptions is the year of the build (Seoul time), so the first build
+// of January moves every page to the new year. Recheck the fees before that build.
+const today = new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Seoul' });
+const fillYear = o => { for (const k in o) typeof o[k] === 'string' ? o[k] = o[k].replaceAll('{Y}', today.slice(0, 4)) : o[k] && typeof o[k] === 'object' && fillYear(o[k]); };
+fillYear([SF.MARKETS, SF.GROUPS, SF.GUIDES, SF.I18N]);
+
 const OG_IMAGE = '/og.png';  // 1200x630, drawn by og-image.py
 const SITE = { name: 'MarketFee', url: 'https://marketfee.org', adsensePub: 'ca-pub-5695549885895685', email: 'hana108789@gmail.com' };
 // Kakao AdFit unit (DAN-…, 320x100) from adfit.kakao.com. Korean pages only: its advertisers are Korean.
@@ -433,7 +439,6 @@ ${sourcesLine(m, lang)}
 // hash changes. lastmod.json is committed so the dates survive between builds.
 const crypto = require('crypto');
 const LASTMOD_FILE = path.join(__dirname, 'lastmod.json');
-const today = new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Seoul' });
 const known = fs.existsSync(LASTMOD_FILE) ? JSON.parse(fs.readFileSync(LASTMOD_FILE, 'utf8')) : {};
 const lastmod = {};
 for (const u of urls) {
