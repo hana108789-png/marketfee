@@ -223,6 +223,8 @@ const crumbLd = (lang, name) => ld({
 const faqLd = faq => `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) })}</script>`;
 // m.updated: the date this marketplace's rates were last checked against its official pages
 const sourcesLine = (m, lang) => `<p class="meta">${esc(SF.I18N[lang].updated)}: ${m.updated || SF.UPDATED} · ${esc(SF.I18N[lang].sources)}: ${m.sources.map(x => `<a href="${x.u}" rel="nofollow noopener" target="_blank">${esc(x.n)}</a>`).join(', ')}</p>`;
+// Pages that list several marketplaces are as fresh as the latest of them.
+const latest = ms => ms.map(m => m.updated || SF.UPDATED).sort().at(-1);
 // m.news: [{ d: 'YYYY-MM-DD', ko: '…', ja: '…' }] — fee changes a returning seller should see first, newest first.
 const newsOf = (m, lang) => (m.news || []).filter(x => x[lang]).sort((a, b) => b.d.localeCompare(a.d));
 const newsList = (h, items) => items.length ? `<div class="news"><b>${esc(h)}</b><ul>${items.join('')}</ul></div>` : '';
@@ -245,7 +247,7 @@ const rateRange = (m, lang) => {
   const nums = cat.o.flatMap(o => String(o.v).split('+')[0].split('|').map(Number)).filter(x => x > 0);
   if (!nums.length) return '';
   const dec = x => x.toLocaleString(SF.LOCALE[lang], { maximumFractionDigits: 1 });
-  const lo = Math.min(...nums), hi = Math.max(...nums);
+  const [lo, hi] = m.range || [Math.min(...nums), Math.max(...nums)];
   return `${SF.I18N[lang].commission.replace(/\s*%$/, '')} ${lo === hi ? dec(lo) : dec(lo) + '–' + dec(hi)} %`;
 };
 const card = (m, lang) => `<li><a href="${pathOf(m, lang)}"><b>${esc(pname(m, lang))}</b> <i>${esc(m.region)}</i> <span>${esc(rateRange(m, lang) || m.s[lang].h1)}</span></a></li>`;
@@ -299,7 +301,7 @@ for (const g of SF.GROUPS) {
 <p class="note">${esc(t.editableNote)} ${esc(t.disclaimer)}</p>
 <section class="wrap"><h2>${esc(t.feeTableH)}</h2><ul class="notes">${s.notes.map(x => `<li>${esc(x)}</li>`).join('')}</ul></section>
 ${faqHtml(s.faq, lang)}
-<p class="meta">${esc(t.updated)}: ${SF.UPDATED}. ${esc(t.disclaimer)}</p>
+<p class="meta">${esc(t.updated)}: ${latest(members)}. ${esc(t.disclaimer)}</p>
 <div class="ad" data-slot="bottom"></div>
 <section class="wrap"><h2>${esc(t.otherCalcs)}</h2><ul class="list">${members.map(m => card(m, langsOf(m).includes(lang) ? lang : 'en')).join('')}</ul></section>
 </article>
@@ -343,7 +345,7 @@ ${order.map(code => {
     return `<h2>${esc(SF.COUNTRY[code][lang])}${g ? ` <a class="h2link" href="${cmpPath(g, lang)}">${esc(t.compareH)} →</a>` : ''}</h2>
 <ul class="list cards">${byCountry[code].map(m => card(m, lang)).join('')}</ul>${(gs => gs.length ? `<p class="guides">${esc(t.guidesH)}: ${gs.map(m => `<a href="${guidePath(m, lang)}">${esc(pname(m, lang))}</a>`).join(' · ')}</p>` : '')(byCountry[code].filter(m => guideOf(m, lang)))}`;
   }).join('')}
-<p class="meta">${esc(t.updated)}: ${SF.UPDATED}. ${esc(t.disclaimer)}</p>
+<p class="meta">${esc(t.updated)}: ${latest(marketsIn(lang))}. ${esc(t.disclaimer)}</p>
 </article>`;
   fs.mkdirSync(dist(hubUrl), { recursive: true });
   // Each hub now carries a different set of marketplaces, so name the ones it actually links to
@@ -365,7 +367,10 @@ ${order.map(code => {
   const hubTitle = t.hubTitle.replace('{markets}', names(room(t.hubTitle, 60)));
   const hubDesc = t.hubDesc.replace('{markets}', names(room(t.hubDesc, 155)));
   const hubAlts = SF.LANGS.map(l => ({ lang: l, url: hubOf(l) }));
-  fs.writeFileSync(dist(hubUrl, 'index.html'), layout({ lang, url: hubUrl, body: hubBody, title: hubTitle, desc: hubDesc, alternates: hubAlts }));
+  // Google takes the site name in results from WebSite markup, and only from the domain's root page.
+  const siteLd = hubUrl === '/' ? ld({ '@type': 'WebSite', name: SITE.name, alternateName: 'marketfee.org', url: SITE.url + '/',
+    publisher: { '@type': 'Organization', name: SITE.name, url: SITE.url + '/', logo: SITE.url + '/favicon.png' } }) : '';
+  fs.writeFileSync(dist(hubUrl, 'index.html'), layout({ lang, url: hubUrl, body: hubBody, title: hubTitle, desc: hubDesc, head: siteLd, alternates: hubAlts }));
   urls.push({ url: hubUrl, alternates: hubAlts, lang, title: hubTitle, desc: hubDesc });
 }
 
@@ -422,7 +427,7 @@ ${sourcesLine(m, lang)}
 </article>`;
     const articleLd = ld({ '@type': 'Article', headline: g.h1, description: g.desc, inLanguage: lang, image: [SITE.url + OG_IMAGE],
       // full ISO 8601 with the Korean offset: a bare date draws "datetime missing time zone" from Google
-      datePublished: (g.updated || SF.UPDATED) + 'T00:00:00+09:00', dateModified: (g.updated || SF.UPDATED) + 'T00:00:00+09:00',
+      datePublished: (g.published || g.updated || SF.UPDATED) + 'T00:00:00+09:00', dateModified: (g.updated || SF.UPDATED) + 'T00:00:00+09:00',
       author: { '@type': 'Organization', name: SITE.name, url: SITE.url },
       publisher: { '@type': 'Organization', name: SITE.name, url: SITE.url },
       mainEntityOfPage: SITE.url + url });

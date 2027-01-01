@@ -4,6 +4,10 @@ import GONE from './gone.js';
 
 const RETIRED = new Set(GONE);
 
+// Crawlers that feed search and AI answers; *-User ones fetch a page because someone asked the assistant.
+// ponytail: trusts the user agent, so a faked one is counted; check published IP ranges if the numbers look odd.
+const BOTS = /GPTBot|OAI-SearchBot|ChatGPT-User|ClaudeBot|Claude-SearchBot|Claude-User|PerplexityBot|Perplexity-User|Googlebot|bingbot|Yeti|Daum|Applebot/i;
+
 // Browsers that have seen this once go straight to https. No preload: that is hard to undo.
 const HSTS = 'max-age=31536000';
 
@@ -34,6 +38,8 @@ export default {
     }
 
     const res = await env.ASSETS.fetch(request);
+    const bot = request.method === 'GET' && res.ok && url.pathname.endsWith('/') && (request.headers.get('user-agent') || '').match(BOTS);
+    if (bot && env.AE) env.AE.writeDataPoint({ blobs: [url.pathname, 'bot', bot[0]], indexes: [url.pathname] });
     const out = new Response(res.body, res);
     out.headers.set('strict-transport-security', HSTS);
     return out;

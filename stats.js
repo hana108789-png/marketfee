@@ -18,7 +18,8 @@ const sql = q => fetch(`https://api.cloudflare.com/client/v4/accounts/${ACCOUNT}
   return JSON.parse(text).data || [];
 });
 
-const since = `toDateTime(timestamp) > now() - INTERVAL '${DAYS}' DAY`;
+const period = `toDateTime(timestamp) > now() - INTERVAL '${DAYS}' DAY`;
+const since = `${period} AND blob2 != 'bot'`;   // crawler page reads (worker.js) are reported on their own
 const pct = (a, b) => b ? (a / b * 100).toFixed(0) + '%' : '–';
 const table = (rows, cols) => {
   if (!rows.length) return '  (없음)';
@@ -129,6 +130,7 @@ const table = (rows, cols) => {
 
   await daily();
   await visits();
+  await bots();
   await webAnalytics();
 })().catch(e => { console.error('조회 실패:', e.message); process.exit(1); });
 
@@ -146,6 +148,24 @@ async function daily() {
     { h: '기록', f: r => Math.round(Number(r.n)) },
     { h: '사람', f: r => Math.round(Number(r.humans)) },
     { h: '계산 사용', f: r => Math.round(Number(r.used)) }
+  ]));
+}
+
+// Pages read by search and AI crawlers, recorded by worker.js since 2027-01-01. ChatGPT-User, Claude-User and
+// Perplexity-User mean someone asked the assistant and it opened the page to answer.
+async function bots() {
+  const rows = await sql(`
+    SELECT blob3 AS bot, blob1 AS path, sum(_sample_interval) AS n
+    FROM analytics_engine WHERE ${period} AND blob2 = 'bot' GROUP BY bot, path ORDER BY n DESC LIMIT 1000`);
+  const by = {};
+  for (const r of rows) (by[r.bot] ??= []).push(r);
+  const sum = list => Math.round(list.reduce((a, r) => a + Number(r.n), 0));
+  console.log('\n검색·AI 로봇이 읽은 페이지');
+  console.log(table(Object.entries(by).sort((a, b) => sum(b[1]) - sum(a[1])), [
+    { h: '로봇', f: r => r[0] },
+    { h: '횟수', f: r => sum(r[1]) },
+    { h: '페이지', f: r => r[1].length },
+    { h: '많이 읽은 곳', f: r => r[1].slice(0, 3).map(x => x.path).join(' ') }
   ]));
 }
 
@@ -230,8 +250,8 @@ async function webAnalytics() {
 
   // Which page each search engine sent people to — the beacon cannot see referrers.
   const land = await gq('dimensions { refererHost requestPath }', 'sum_visits_DESC', 30);
-  const fromSearch = land.filter(r => /google|naver|bing|yahoo|daum|duckduckgo|ecosia|yandex/.test(r.dimensions.refererHost || ''));
-  console.log('\n검색엔진 → 도착 페이지');
+  const fromSearch = land.filter(r => /google|naver|bing|yahoo|daum|duckduckgo|ecosia|yandex|chatgpt|openai|perplexity|gemini|copilot|claude/.test(r.dimensions.refererHost || ''));
+  console.log('\n검색엔진·AI → 도착 페이지');
   console.log(fromSearch.length ? table(fromSearch, [
     { h: '검색엔진', f: r => r.dimensions.refererHost },
     { h: '페이지', f: r => r.dimensions.requestPath },
